@@ -1,0 +1,1 @@
+[![CI Tests](https://github.com/skywan2002/financial-news-agent/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/skywan2002/financial-news-agent/actions/workflows/test.yml)
